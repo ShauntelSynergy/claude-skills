@@ -1,0 +1,26 @@
+{
+  "name": "davinci-eq-promo",
+  "version": "1.0.0",
+  "description": "DaVinci EQ promo video — built with Remotion",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render PromoVideo out/davinci-eq-promo.mp4",
+    "preview": "remotion studio"
+  },
+  "dependencies": {
+    "remotion": "^4.0.0",
+    "@remotion/renderer": "^4.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  },
+  "remotion": {
+    "fps": 30,
+    "width": 1920,
+    "height": 1080
+  }
+}
